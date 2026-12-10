@@ -1,0 +1,8 @@
+customtkinter>=5.2.2
+opencv-python>=4.8
+mediapipe==0.10.14
+numpy>=1.24,<2.0
+sounddevice>=0.4.6
+matplotlib>=3.7
+Pillow>=10.0
+bleak>=0.21
